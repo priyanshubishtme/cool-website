@@ -2,6 +2,10 @@
 
 An explorable foothill town and a conventional, route-based portfolio for Priyanshu Bisht. The page starts with the physical Three.js/Rapier town when WebGL is available; the illustrated HTML/CSS town is a complete fallback, not a replacement for the 3D experience.
 
+**Where to start**
+
+Explore the town, then open a project through the standard navigation. Check that visitors can reach the same content without using the 3D controls.
+
 ## Run locally
 
 Requirements: Node.js `20.19+` or `22.12+` and npm. Install the locked dependencies and start Vite:
@@ -79,3 +83,7 @@ npm test
 The browser suite verifies the 3D canvas and ready state, onboarding/map behavior, keyboard movement, camera orbit, bus travel and skip states, route navigation, Help Desk input ownership, mobile physical-world readiness, touch movement, responsive overflow, and browser runtime errors. If the sandbox blocks local loopback access, run the same commands in a normal local terminal.
 
 The player uses a fixed 60 Hz Rapier character controller, capsule collision, autostep and ground snap. Static colliders protect building footprints, hedges, trees, steps, and the town boundary; the bus has a kinematic collider while moving. See [DEPLOYMENT.md](DEPLOYMENT.md) for hosting, immutable hashed-asset caching, and direct-route fallback requirements.
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
